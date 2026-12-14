@@ -155,5 +155,3 @@ def list_orders():
         for row in rows
     ]
 
-
-init_db()
