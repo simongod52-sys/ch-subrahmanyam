@@ -1,27 +1,31 @@
 # Customer Churn Analysis
 
-**Role focus:** Data Analyst / Business Analyst  
+**Portfolio role:** Junior Data Analyst / Business Analyst  
 **Stack:** Python, Pandas, Matplotlib
 
-## Business problem
-A subscription business wants to understand which customer groups are more likely to leave.
+## What it does
+- Validates customer records and normalizes common Yes/No churn values.
+- Calculates overall churn rate.
+- Compares churn by contract type and customer-tenure group.
+- Exports CSV summaries, a chart, and a text summary.
 
-## Analysis questions
-- What percentage of customers churned?
-- Does churn vary by contract type or tenure?
-- Which customer segments need retention attention?
-- What actions could improve customer retention?
-
-## Run locally
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
+## Run on Windows (PowerShell)
+```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 python analyze.py
 ```
 
-The script uses a small illustrative dataset by default. You can provide a CSV containing `customer_id, tenure_months, contract_type, monthly_charges, churn`.
+Use your own CSV:
+```powershell
+python analyze.py .\customers.csv --output .\outputs
+``
 
-## Important
-The included sample is synthetic and only demonstrates the analysis workflow. Do not present its results as findings about a real company. For a stronger portfolio, use a properly licensed public churn dataset and document its source.
+Required CSV columns: `customer_id, tenure_months, contract_type, monthly_charges, churn`. Churn values may be Yes/No, Y/N, 1/0, or true/false.
+
+## Output
+The `outputs/` directory contains `churn_by_contract.csv`, `churn_by_tenure.csv`, `churn_by_contract.png`, and `summary.txt`.
+
+## Data note
+The default dataset is synthetic and only demonstrates the analysis workflow. It is not evidence about a real business. For a stronger portfolio, use a properly licensed public dataset and cite its source.
