@@ -18,16 +18,35 @@ I'm an Artificial Intelligence and Machine Learning (AIML) student at **R K Coll
 | Area | Technologies |
 |---|---|
 | Programming | Python |
-| AI & Data | Artificial Intelligence, Machine Learning |
+| AI & Data | Artificial Intelligence, Machine Learning, Pandas |
 | Backend | FastAPI, REST APIs |
 | Database | SQL |
 | Web Basics | HTML, CSS |
 | Tools | Git, GitHub |
 
+## Featured Projects
+
+### 1. ShopSphere – E-commerce REST API
+A Python FastAPI backend starter for managing products and orders.
+- Technologies: Python, FastAPI, Pydantic
+- [View project](projects/shopsphere-api/)
+
+### 2. Retail Sales Analysis
+A data analysis project that explores revenue by product, category, region, and month.
+- Technologies: Python, Pandas, Matplotlib
+- [View project](projects/retail-sales-analysis/)
+
+### 3. Customer Churn Analysis
+An analysis workflow that studies churn patterns by customer tenure and contract type.
+- Technologies: Python, Pandas, Matplotlib
+- [View project](projects/customer-churn-analysis/)
+
+[View all projects](projects/)
+
 ## Current Learning Goals
 
 - Strengthen Python and data structures
-- Build practical AI/ML projects
+- Build practical AI/ML and data analytics projects
 - Learn model evaluation and deployment
 - Develop backend APIs with FastAPI
 - Maintain clean, documented GitHub repositories
@@ -38,4 +57,4 @@ I'm an Artificial Intelligence and Machine Learning (AIML) student at **R K Coll
 
 ---
 
-⭐ Thanks for visiting my repository. I'm learning consistently and sharing my progress through projects.
+⭐ Thanks for visiting my profile. I'm learning consistently and sharing my progress through projects.
